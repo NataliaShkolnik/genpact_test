@@ -1,0 +1,67 @@
+
+# Playwright
+node_modules/
+/test-results/
+/tests/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+
+# --- OS junk ---
+.DS_Store
+Thumbs.db
+
+# --- IDEs ---
+.vs/                         # Visual Studio
+.idea/                       # Rider
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+# Uncomment if you don't want to commit VS Code settings
+#.vscode/
+
+# --- Build outputs ---
+bin/
+obj/
+out/
+[Bb]uild/
+[Ll]og/
+[Ll]ogs/
+x64/
+x86/
+[Aa]rtifacts/
+
+# --- NuGet ---
+*.nupkg
+*.snupkg
+packages/
+# If you use packages.config you might keep packages/ build scripts:
+!packages/build/
+.nuget/NuGet.exe
+
+# --- Test results / coverage ---
+TestResult*/
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+*.codecoverage
+
+# --- Playwright (artifacts you don’t usually want in Git) ---
+# Reports & test outputs you create locally/CI
+playwright-report/
+test-results/
+# Traces, videos, screenshots (adjust paths to your project if you store them elsewhere)
+**/trace*.zip
+**/traces/
+**/videos/
+**/screenshots/
+
+# --- Misc cache/temp ---
+*.tmp
+*.temp
+*.log
+*.pid
